@@ -1,7 +1,7 @@
-//WAP which demonstrate the use of \n, \t escape sequences
+//WAP to display a "Hello World message"
 #include<stdio.h>
 int main()
 {
-      printf("Hello World \n \t Save Water");
+      printf("Hello World");
       return 0;
 }
