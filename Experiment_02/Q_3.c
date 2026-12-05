@@ -13,3 +13,6 @@ int main()
     printf("%d seconds is equal to %d hours, %d minutescand %d seconds",os,h,m,s);
     return 0;
 }
+
+
+//Made By: Riya Panjroliwala ---- IT Department ---- DDU,Nadiad
